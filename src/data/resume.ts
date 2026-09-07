@@ -33,7 +33,7 @@ export const techStack = [
     title: "Infrastructure",
     size: "sm",
     description: "Docker, AWS, GCP, Git",
-    items: ["Docker", "AWS", "GCP", "Git", "Firebase", "Supabase"],
+    items: ["Docker", "AWS", "GCP", "Git", "Firebase", "Supabase", "Vercel", "Netlify", "Render", "Railway"],
   },
 ];
 
@@ -48,6 +48,19 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "ug_locations: A Flutter package for Uganda's Administrative Divisions",
+    year: "2026",
+    category: "product",
+    stack: ["Flutter", "Dart"],
+    highlights: [
+      "A Flutter package providing a comprehensive list of Uganda's administrative divisions",
+      "Enables fuzzy search and retrieval of districts, sub-counties, parishes, and villages",
+      "Easy integration into existing Flutter applications for offline-first location-based features",
+      "Support for both mobile and web platforms, ensuring broad compatibility",
+    ],
+    link: "https://pub.dev/packages/ug_locations",
+  },
+  {
     title: "Federated Dermatology Screening & Neuro-Symbolic Reasoning",
     year: "2026",
     category: "research",
@@ -61,7 +74,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    title: "IoT Security — Reinforcement Learning Intrusion Detection System",
+    title: "IoT Security : Reinforcement Learning Intrusion Detection System",
     year: "2025",
     category: "research",
     stack: ["Python", "PyTorch", "TensorFlow", "FastAPI", "Docker", "RL", "Knowledge Distillation"],
@@ -74,7 +87,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    title: "Water and Pumps International — Company Website & Internal ERP",
+    title: "Water and Pumps International : Company Website & Internal ERP",
     year: "2026",
     category: "product",
     stack: ["Django", "React", "JavaScript", "Docker"],
@@ -86,7 +99,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    title: "Waterway ERP — Internal Admin Frontend",
+    title: "Waterway ERP : Internal Admin Frontend",
     year: "2026",
     category: "product",
     stack: ["Django", "React", "JavaScript"],
@@ -96,7 +109,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    title: "Course Correct — Tutoring Platform",
+    title: "Course Correct : Tutoring Platform",
     year: "2025",
     category: "product",
     stack: ["Flutter", "Dart", "C++", "Swift"],
@@ -169,7 +182,7 @@ export const education = [
 ];
 
 export const achievement = {
-  title: "1st Prize — 7th National Conference on Communications",
+  title: "1st Prize : 7th National Conference on Communications",
   org: "Uganda Communications Commission (UCC)",
   year: "July 2022",
   description:
